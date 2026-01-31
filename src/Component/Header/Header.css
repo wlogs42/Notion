@@ -1,0 +1,41 @@
+.header{
+    padding: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.navlink-header{
+    text-decoration: none;
+    font-weight: 600;
+    margin: 0 14px;
+    font-size: 20px;
+    color: #333333;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.navlink-header::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: #6c63ff;
+    transition: width 0.3s ease;
+}
+
+.navlink-header:hover::after,
+.navlink-header.active::after {
+    width: 100%;
+}
+
+.navlink-header:hover {
+    color: #6c63ff;
+}
+
+.navlink-header.active {
+    color: #6c63ff;
+}

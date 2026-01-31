@@ -1,0 +1,63 @@
+{
+  "notions": [
+    {
+      "id": "b877",
+      "title": "I'm write this today",
+      "content": "notepad app",
+      "color": "#008cb4"
+    },
+    {
+      "id": "d605",
+      "title": "next goal write routing",
+      "content": "and all",
+      "color": "#b51a00"
+    },
+    {
+      "id": "c3d4",
+      "title": "Grocery list",
+      "content": "Milk, Bread, Eggs, Butter, Coffee, Apples, Bananas, Chicken, Rice, Pasta.",
+      "color": "#f4b400"
+    },
+    {
+      "id": "e5f6",
+      "title": "Workout plan",
+      "content": "Push-ups 50, Squats 100, Plank 3 min, Running 5 km.",
+      "color": "#ff6d01"
+    },
+    {
+      "id": "g7h8",
+      "title": "Project ideas",
+      "content": "Build a React app with dynamic routing, CRUD operations, and a modern UI.",
+      "color": "#0091ea"
+    },
+    {
+      "id": "i9j0",
+      "title": "Books to read",
+      "content": "1984 by George Orwell, To Kill a Mockingbird by Harper Lee, The Great Gatsby by F. Scott Fitzgerald.",
+      "color": "#8e24aa"
+    },
+    {
+      "id": "be47",
+      "title": "don't have idea",
+      "content": "hey be I can write another project",
+      "color": "#6c63ff"
+    }
+  ],
+  "todos": [
+    {
+      "id": "75ac",
+      "text": "do homework today",
+      "completed": true
+    },
+    {
+      "id": "db73",
+      "text": "dop",
+      "completed": false
+    },
+    {
+      "id": "2b66",
+      "text": "buy milk",
+      "completed": false
+    }
+  ]
+}
